@@ -1,7 +1,7 @@
 - Outline
   - What *TypeScript-STL* is?
   - References
-  - Projects using *TypeScript-STL*
+  - Dependents
 - [Differences between C++/STL](Differences)
   - [Naming Convention](Differences#naming-convention)
   - [Operator Overriding](Differences#operator-overriding)

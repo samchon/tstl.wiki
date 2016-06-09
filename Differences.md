@@ -4,7 +4,7 @@ Let's talk about which differences exist between *C++/STL* and *TypeScript-STL*.
 ## Naming convention
 #### TypeScript-STL follows Camel notation in class name.
 C++/STL | TypeScript-STL
-----|---------------------------
+--------|----------------
 [std::vector](http://www.cplusplus.com/reference/vector/vector) | [std.Vector](http://samchon.github.io/stl/api/classes/std.vector.html)
 [std::list](http://www.cplusplus.com/reference/list/list) | [std.List](http://samchon.github.io/stl/api/classes/std.list.html)
 [std::deque](http://www.cplusplus.com/reference/deque/deque) | [std.Deque](http://samchon.github.io/stl/api/classes/std.deque.html)
@@ -19,7 +19,7 @@ Those naming notation (Camel) is also adjusted in [Exception](http://samchon.git
 
 #### Map and Set containers have their own specific name following algorithm.
 C++/STL | TypeScript-STL
-----|---------------------------
+--------|----------------
 [std::set](http://www.cplusplus.com/reference/set/set) | [std.TreeSet](http://samchon.github.io/stl/api/classes/std.treeset.html)
 [std::multiset](http://www.cplusplus.com/reference/set/multiset) | [std.TreeMultiSet](http://samchon.github.io/stl/api/classes/std.treemultiset.html)
 [std::unordered_set](http://www.cplusplus.com/reference/unordered_set/unordered_set) | [std.HashSet](http://samchon.github.io/stl/api/classes/std.hashset.html)
@@ -35,7 +35,7 @@ Their name is following their own mapping algorithm. *TreeMap* is a map containe
 
 #### However, function names are following snake notation like C++/STL.
 C++/STL | TypeScript-STL
-----|---------------------------
+--------|----------------
 [std::bind](http://www.cplusplus.com/reference/functional/bind) | [std.bind](http://samchon.github.io/stl/api/modules/std.html#bind)
 [std::find_if](http://www.cplusplus.com/reference/algorithm/find_if) | [std.find_if](http://samchon.github.io/stl/api/modules/std.html#find_if)
 [std::vector::push_back](http://www.cplusplus.com/reference/vector/vector/push_back) | [std.Vector.push_back](http://samchon.github.io/stl/api/classes/std.vector.html#push_back)
@@ -43,11 +43,11 @@ C++/STL | TypeScript-STL
 
 Class name is following *Camel notation*, however, function name is following *Snake notation* which is being followed by *C++/STL* too.
 
-## Operator
-#### Operator overriding.
+## Operator Overriding
+#### Substitute operator overriding.
 
 C++/STL | TypeScript-STL
-----|---------------------------
+--------|----------------
 operator< | [less](http://samchon.github.io/stl/api/interfaces/std.icomparable.html#less)
 operator== | [equal_to](http://samchon.github.io/stl/api/interfaces/std.icomparable.html#equal_to)
 
@@ -77,10 +77,10 @@ namespace std
 }
 ```
 
-#### Instead of using comparison operator.
+#### Using promised operator.
 
 C++/STL | TypeScript-STL Global Method | TypeScript-STL Member Method
-----|---------------------------
+--------|------------------------------|------------------------------
 A < B | [std.less](http://samchon.github.io/stl/api/modules/std.html#less)(A, B) | A.[less](http://samchon.github.io/stl/api/interfaces/std.icomparable.html#less)(B)
 A == B | [std.equal_to](http://samchon.github.io/stl/api/modules/std.html#equal_to)(A, B) | A.[equal_to](http://samchon.github.io/stl/api/interfaces/std.icomparable.html#equal_to)(B)
 A <= B | [std.less_equal](http://samchon.github.io/stl/api/modules/std.html#less_equal)(A, B) | A.less(B) *OR* A.less(B)
@@ -107,7 +107,7 @@ console.log(std.equal_to(pair2)); // true, IT'S OK
 ##### Operators
 
 C++/STL | TypeScript-STL
-----|---------------------------
+--------|----------------
 operator== | [equal_to](http://samchon.github.io/stl/api/classes/std.iterator.html#equal_to)
 operator* | [value](http://samchon.github.io/stl/api/classes/std.iterator.html#value)
 operator-- | [prev](http://samchon.github.io/stl/api/classes/std.iterator.html#prev)
@@ -131,14 +131,14 @@ for (let it = intArray.begin(); !it.equal_to(intArray.end()); it = it.next())
 ##### Advance Returns
 
 C++/STL | TypeScript-STL
-----|---------------------------
+--------|----------------
 ```it++;``` | ```it = it.next();```
 ```next(it);``` | ```it = it.next();```
 ```advance(it, 5);``` | ```it = it.advance(5);```
 
 
 
-## Tree Container, Sequence Template Parameter
+## Tree Container
 ``` cpp
 std::map<int, std::string, std::greater<std::string>> default_map;
 std::map<int, std::string, std::greater<std::string>> assigned_map(default_map.begin(), default_map.end());
@@ -149,9 +149,4 @@ let defaultMap = new std.Map<string, number>(std.greater);
 let assignedMap = new std.Map<string, number>(defaultMap.begin(), defaultMap.end(), std.greater);
 ```
 
-## Hash Container, Custom Hash Function
-
-## Possible & Impossbile
-#### Both possible
-#### Imposbbiel in TypeScript
-#### Only possible in TypeScript
+## Hash Container

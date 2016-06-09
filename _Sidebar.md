@@ -1,6 +1,7 @@
 - Outline
-  - What TypeScript-STL is?
+  - What *TypeScript-STL* is?
   - References
+  - Projects using *TypeScript-STL*
 - [Differences between C++/STL](Differences)
   - [Naming Convention](Differences#naming-convention)
   - [Operator Overriding](Differences#operator-overriding)
@@ -8,3 +9,9 @@
   - [Tree Container](Differences#tree-container)
   - [Hash Container](Differences#hash-container)
 - Tutorial
+  - Linear Container
+  - Tree Container
+  - Hash Container
+  - Miscellaneous
+    - Algorithm
+    - Functional

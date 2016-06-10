@@ -2,7 +2,7 @@
   - What *TypeScript-STL* is?
   - References
   - Dependents
-- [**Differences between C++](Differences)
+- [**Differences between C++**](Differences)
   - [Naming Convention](Differences#naming-convention)
   - [Operator Overriding](Differences#operator-overriding)
   - [Iterator](Differences#iterator)

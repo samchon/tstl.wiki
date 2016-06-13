@@ -1,17 +1,19 @@
-- **Outline**
-  - What *TypeScript-STL* is?
-  - References
-  - Dependents
-- [**Differences between C++**](Differences)
-  - [Naming Convention](Differences#naming-convention)
-  - [Operator Overriding](Differences#operator-overriding)
-  - [Iterator](Differences#iterator)
-  - [Tree Container](Differences#tree-container)
-  - [Hash Container](Differences#hash-container)
-- **Tutorial**
-  - Linear Container
-  - Tree Container
-  - Hash Container
-  - Miscellaneous
-    - Algorithm
-    - Functional
+##### Index
+
+  - [**Outline**](Home)
+    - [*TypeScript-STL*](Home#introduction)
+    - [References](Home#references)
+    - [Installation](Home#installation)
+  - [**Differences between C++**](Differences)
+    - [Naming Convention](Differences#naming-convention)
+    - [Operator Overriding](Differences#operator-overriding)
+    - [Iterator](Differences#iterator)
+    - [Tree Container](Differences#tree-container)
+    - [Hash Container](Differences#hash-container)
+  - [**Tutorial**](Tutorial)
+    - [Linear Container](Tutorial#linear-container)
+    - [Tree Container](Tutorial#tree-container)
+    - [Hash Container](Tutorial#hash-container)
+    - [Miscellaneous](Tutorial-Miscellaneous)
+      - [Algorithm](Tutorial-Miscellaneous#algorithm)
+      - [Functional](Tutorial-Miscellaneous#functional)

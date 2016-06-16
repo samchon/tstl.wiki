@@ -1,7 +1,7 @@
 ##### Index
 
   - [**Outline**](Home)
-    - [*TypeScript-STL*](Home#introduction)
+    - [Introduction](Home#introduction)
     - [References](Home#references)
     - [Installation](Home#installation)
   - [**Differences between C++**](Differences)

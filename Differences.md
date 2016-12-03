@@ -51,7 +51,7 @@ Class name is following *Camel notation*, however, function name is following *S
 C++/STL | TypeScript-STL
 ----|---------------------------
 operator< | [less](http://samchon.github.io/typescript-stl/api/interfaces/std.icomparable.html#less)
-operator== | [equal_to](http://samchon.github.io/typescript-stl/api/interfaces/std.icomparable.html#equal_to)
+operator== | [equals](http://samchon.github.io/typescript-stl/api/interfaces/std.icomparable.html#equals)
 
 In *C++*, operator overriding in a class level is possible. Unlike *C++*, *JavScript* doesn't support the operator overriding, so we cannot do such thing like *C++* in *JavaScript*. However, we need similar function for standard comparison to use *STL containers*. For an example, [TreeMap](http://samchon.github.io/typescript-stl/api/classes/std.treemap.html) requires comparison method for sorting and constructing a [B+ Tree](http://samchon.github.io/typescript-stl/api/classes/std.base.xtree.html). Of course, many algorithms in *STL* also requires it, **operator overriding**.
 
@@ -71,7 +71,7 @@ namespace std
 				return std.less(this.second, pair.second);
 		}
 	
-		public equal_to<U1 extends T1, U2 extends T2>(pair: Pair<U1, U2>): boolean
+		public equals<U1 extends T1, U2 extends T2>(pair: Pair<U1, U2>): boolean
 		{
 			return std.equal_to(this.first, pair.first) && std.equal_to(this.second, pair.second);
 		}
@@ -100,7 +100,7 @@ let pair2 = std.make_pair("samchon", "Jeongho Nam");
 
 // VALIDATE
 console.log(pair1 == pair2); // false, DON'T USE IT.
-console.log(pair.equal_to(pair2)); // true, RECOMMENDED
+console.log(pair.equals(pair2)); // true, RECOMMENDED
 console.log(std.equal_to(pair2)); // true, IT'S OK
 ```
 
@@ -110,7 +110,7 @@ console.log(std.equal_to(pair2)); // true, IT'S OK
 
 C++/STL | TypeScript-STL
 ----|---------------------------
-operator== | [equal_to](http://samchon.github.io/typescript-stl/api/classes/std.iterator.html#equal_to)
+operator== | [equals](http://samchon.github.io/typescript-stl/api/classes/std.iterator.html#equal_to)
 operator* | [value](http://samchon.github.io/typescript-stl/api/classes/std.iterator.html#value)
 operator-- | [prev](http://samchon.github.io/typescript-stl/api/classes/std.iterator.html#prev)
 operator++ | [next](http://samchon.github.io/typescript-stl/api/classes/std.iterator.html#next)
@@ -128,7 +128,7 @@ for (auto it = int_array.begin(); it != int_array.end(); it++)
 let intArray = new std.Vector<number>(5, 1);
 
 // for (auto it = intArray.begin(); it != intArray.end(); it++)
-for (let it = intArray.begin(); !it.equal_to(intArray.end()); it = it.next())
+for (let it = intArray.begin(); !it.equals(intArray.end()); it = it.next())
 	console.log(it.value); // std::cout << *it << std::endl;
 ```
 
@@ -167,7 +167,7 @@ private:
 	
 public:
 	// MUST BE SPECIFIED IN TEMPLATE PARAMETER
-	static size_t hash()
+	static size_t hashCode()
 	{
 		return std::hash(key);
 	}
@@ -184,7 +184,7 @@ class Entry<Key, T>
 	private value: T;
 
 	// WHEN MEMBER FUNCTION {hash()} is defined, then be used automatically.
-	public hash(): number
+	public hashCode(): number
 	{
 		return std.hash(key);
 	}

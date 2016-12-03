@@ -9,7 +9,7 @@ STL (Standard Template Library) Containers and Algorithms for TypeScript
 
 TypeScript-STL is an open-source JavaScript library providing containers and algorithms migrated from C++ STL. You can enjoy STL containers and algorithms in JavaScript. If TypeScript, you will be much happier feeling like using originla STL with type restriction and template programming.
 
-![Abstract Containers](http://samchon.github.io/typescript-stl/api/assets/images/design/abstract_containers.png)
+![Abstract Containers](http://samchon.github.io/typescript-stl/images/design/class_diagram/abstract_containers.png)
 
 ##### Containers
   - [**Linear containers**](http://samchon.github.io/typescript-stl/api/interfaces/std.base.container.ilinearcontainer.html)
@@ -38,7 +38,7 @@ TypeScript-STL is an open-source JavaScript library providing containers and alg
   - [&lt;functional&gt;](http://www.cplusplus.com/reference/functional)
     - [std.bind](http://samchon.github.io/typescript-stl/api/modules/std.html#bind)
   - [&lt;utility&gt;](http://www.cplusplus.com/reference/utility)
-    - [std.Pair](http://samchon.github.io/typescript-stl/api/classes/std.pair.html) 
+    - [std.Pair](http://samchon.github.io/typescript-stl/api/classes/std.pair.html)
 
 
 
@@ -52,16 +52,22 @@ You can learn and explore about TypeScript-STL more deeply with such below:
 
 
 ## Installation
-Installing *TypeScript-STL* in **node** is very easy. Just install with **npm**.
+Installing *TypeScript-STL* in **node** is very easy. Just install with **npm** and **tsd**.
 
 #### Node
-``` npm install -g typescript-stl ```
+``` bash
+# Install TypeScript-STL from NPM modules
+npm install --save typescript-stl 
+
+# If you need header, then fetch from the @types
+npm install --save @types/typescript-stl
+```
 
 #### TypeScript
-Don't forget to referencing header files, ```typescript-stl.d.ts```.
+Don't forget to referencing and importing the ```typescript-stl```.
 
 ``` typescript
-/// <reference path="typescript-stl.d.ts" />
+/// <reference types="typescript-stl" />
 
 import std = require("typescript-stl");
 let map: std.TreeMap<string, number> = new std.TreeMap<string, number>();
@@ -71,7 +77,7 @@ map.insert(["Second", 2]);
 map.insert_or_assign("Third", 3); // C++17 Feature.
 map.set("Fourth", 4); // Non-standard Feature.
 
-for (let it = map.begin(); !it.equal_to(map.end()); it = it.next())
+for (let it = map.begin(); !it.equals(map.end()); it = it.next())
 	console.log(it.first, it.second); // key => string, value => number
 ```
 

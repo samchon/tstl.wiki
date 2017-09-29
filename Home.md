@@ -1,112 +1,112 @@
 # TypeScript-STL
+[![NPM](https://nodei.co/npm/tstl.png?downloads=true&downloadRank=true&stars=true)](https://nodei.co/npm/tstl)
+  - GitHub Repository: https://github.com/samchon/tstl
+  - Guide Documents: https://github.com/samchon/tstl/wiki
 
-[![NPM](https://nodei.co/npm/typescript-stl.png?downloads=true&downloadRank=true&stars=true)](https://nodei.co/npm/typescript-stl)
 
-GitHub Repository: https://github.com/samchon/typescript-stl
 
 ## Introduction
-STL (Standard Template Library) Containers and Algorithms for TypeScript
+C++ STL (Standard Template Library) *Containers* and *Algorithms* for the **TypeScript**.
 
-TypeScript-STL is an open-source JavaScript library providing containers and algorithms migrated from C++ STL. You can enjoy STL containers and algorithms in JavaScript. If TypeScript, you will be much happier feeling like using originla STL with type restriction and template programming.
+**T**ypeScript-**STL** is an open-source project providing **containers** and **algorithms** migrated from *C++ STL* to *TypeScript*. You can enjoy the STL's own specific *coantainers* and *algorithms* in the JavaScript. If TypeScript, you also can take advantage of type restrictions and generic programming with the TypeScript.
 
-![Abstract Containers](http://samchon.github.io/typescript-stl/images/design/class_diagram/abstract_containers.png)
+Below components are list of provided objects in the **T**ypeScript-**STL**. If you want to know more about the **TypeScript-STL**, then please read the [**Guide Documents**](https://github.com/samchon/tstl/wiki).
 
-##### Containers
-  - [**Linear containers**](http://samchon.github.io/typescript-stl/api/interfaces/std.base.container.ilinearcontainer.html)
-    - [Vector](http://samchon.github.io/typescript-stl/api/classes/std.vector.html)
-    - [List](http://samchon.github.io/typescript-stl/api/classes/std.list.html)
-    - [Deque](http://samchon.github.io/typescript-stl/api/classes/std.deque.html)
+### Containers
+  - **Linear Containers**
+    - [Vector `vector`](http://samchon.github.io/tstl/api/classes/std.vector.html)
+    - [List `list`](http://samchon.github.io/tstl/api/classes/std.list.html)
+    - [Deque `deque`](http://samchon.github.io/tstl/api/classes/std.deque.html)
   - **Associative Containers**
-    - [**Tree-structured Containers**](http://samchon.github.io/typescript-stl/api/classes/std.base.tree.rbtree.html)
-      - [TreeSet](http://samchon.github.io/typescript-stl/api/classes/std.treeset.html)
-      - [TreeMap](http://samchon.github.io/typescript-stl/api/classes/std.treemap.html)
-      - [TreeMultiSet](http://samchon.github.io/typescript-stl/api/classes/std.treemultiset.html)
-      - [TreeMultiMap](http://samchon.github.io/typescript-stl/api/classes/std.treemultimap.html)
-    - [**Hashed Containers**](http://samchon.github.io/typescript-stl/api/classes/std.base.hash.hashbuckets.html)
-      - [HashSet](http://samchon.github.io/typescript-stl/api/classes/std.hashset.html)
-      - [HashMap](http://samchon.github.io/typescript-stl/api/classes/std.hashmap.html)
-      - [HashMultiSet](http://samchon.github.io/typescript-stl/api/classes/std.hashmultiset.html)
-      - [HashMultiMap](http://samchon.github.io/typescript-stl/api/classes/std.hashmultimap.html)
+    - *Tree-structured Containers*
+      - [TreeSet `set`](http://samchon.github.io/tstl/api/classes/std.treeset.html)
+      - [TreeMultiSet `multiset`](http://samchon.github.io/tstl/api/classes/std.treemultiset.html)
+      - [TreeMap `map`](http://samchon.github.io/tstl/api/classes/std.treemap.html)
+      - [TreeMultiMap `multimap`](http://samchon.github.io/tstl/api/classes/std.treemultimap.html)
+    - *Hash-buckets based Container*
+      - [HashSet `unordered_set`](http://samchon.github.io/tstl/api/classes/std.hashset.html)
+      - [HashMultiSet `unordered_multiset`](http://samchon.github.io/tstl/api/classes/std.hashmultiset.html)
+      - [HashMap `unordered_map`](http://samchon.github.io/tstl/api/classes/std.hashmap.html)
+      - [HashMultiMap `unordered_multimap`](http://samchon.github.io/tstl/api/classes/std.hashmultimap.html)
   - **Adaptor Containers**
-    - [Queue](http://samchon.github.io/typescript-stl/api/classes/std.queue.html)
-    - [Stack](http://samchon.github.io/typescript-stl/api/classes/std.stack.html)
-    - [PriorityQueue](http://samchon.github.io/typescript-stl/api/classes/std.priorityqueue.html)
+    - [Queue `queue`](http://samchon.github.io/tstl/api/classes/std.queue.html)
+    - [Stack `stack`](http://samchon.github.io/tstl/api/classes/std.stack.html)
+    - [PriorityQueue `priority_queue`](http://samchon.github.io/tstl/api/classes/std.priorityqueue.html)
 
-##### Global Functions
-  - [&lt;algorithm&gt;](http://www.cplusplus.com/reference/algorithm)
-  - [&lt;exception&gt;](http://www.cplusplus.com/reference/exception)
-  - [&lt;functional&gt;](http://www.cplusplus.com/reference/functional)
-    - [std.bind](http://samchon.github.io/typescript-stl/api/modules/std.html#bind)
-  - [&lt;utility&gt;](http://www.cplusplus.com/reference/utility)
-    - [std.Pair](http://samchon.github.io/typescript-stl/api/classes/std.pair.html)
+### Global Functions
+  - [`<algorithm>`](http://www.cplusplus.com/reference/algorithm/)
+    - [iterations](https://github.com/samchon/tstl/tree/master/src/std/algorithms/iterations.ts)
+    - [modifiers](https://github.com/samchon/tstl/tree/master/src/std/algorithms/modifiers.ts)
+    - [partition](https://github.com/samchon/tstl/tree/master/src/std/algorithms/partition.ts)
+    - [sorting](https://github.com/samchon/tstl/tree/master/src/std/algorithms/sorting.ts)
+    - [binary search](https://github.com/samchon/tstl/tree/master/src/std/algorithms/binary_search.ts)
+    - [union set](https://github.com/samchon/tstl/tree/master/src/std/algorithms/union_set.ts)
+    - [heap](https://github.com/samchon/tstl/tree/master/src/std/algorithms/heap.ts)
+    - [mathmatics](https://github.com/samchon/tstl/tree/master/src/std/algorithms/mathmatics.ts)
+  - [`<exception>`](http://www.cplusplus.com/reference/exception/)
+    - [Exception `exception`](http://samchon.github.io/tstl/api/classes/std.exception.html)
+      - [LogicError `logic_error`](http://samchon.github.io/tstl/api/classes/std.logicerror.html)
+      - [RuntimeError `runtime_error`](http://samchon.github.io/tstl/api/classes/std.runtimeerror.html)
+  - [`<functional>`](http://www.cplusplus.com/reference/functional/)
+    - [IComparable](http://samchon.github.io/tstl/api/interfaces/std.icomparable.html)
+  - [`<utility>`](http://www.cplusplus.com/reference/utility/)
+    - [Pair `pair`](http://samchon.github.io/tstl/api/classes/std.pair.html)
+  - [`<thread>`](https://github.com/samchon/tstl/tree/master/src/std/thread.ts)
+    - [ConditionVariable `condition_variable`](http://samchon.github.io/tstl/api/classes/std.conditionvariable.html)
+    - [Mutex `mutex`](http://samchon.github.io/tstl/api/classes/std.mutex.html) & [TimedMutex `timed_mutex`](http://samchon.github.io/tstl/api/classes/std.timedmutex.html)
+    - [SharedMutex `shared_mutex`](http://samchon.github.io/tstl/api/classes/std.sharedmutex.html) & [SharedTimeMutex `shared_timed_mutex`](http://samchon.github.io/tstl/api/classes/std.sharedtimedmutex.html)
+
+
+## Installation
+### NPM Module
+Installing **TSTL** in *NodeJS* is very easy. Just install with the `npm`
+
+```bash
+# Install TSTL from the NPM module
+npm install --save tstl
+```
+
+### Usage (TypeScript)
+``` typescript
+/// <reference types="tstl" />
+import std = require("tstl");
+
+let map: std.TreeMap<number, string> = new std.TreeMap<number, string>();
+
+// INSERT ITEMS
+map.insert(std.make_pair(1, "First"));
+map.insert([4, "Fourth"]); // via Tuple, C++11 Feature
+map.insert_or_assign(5, "Fifth"); // C++17 Feature
+map.set(9, "Nineth"); // Instead of the operetor[](Key)
+
+// ITERATION
+for (let it = map.begin(); !it.equals(map.end()); it = it.next())
+	console.log(it.first, it.second); // (key => number, value => string)
+
+// LOWER_BOUND
+let x = map.lower_bound(3);
+console.log("lower bound of 3 is: " + x.first + ", " + x.second);
+```
+
+### In Browser
+**TypeScript-STL** follows the `CommonJS` module. 
+
+Use [browserify](https://www.npmjs.com/package/browserify) or just include the **TypeSript-STL**'s JS file with the `<script>` tag.
+
+```html
+<script src="http://samchon.github.io/dist/tstl.min.js"></script>
+```
 
 
 
 ## References
-You can learn and explore about TypeScript-STL more deeply with such below:
-
-  - [Guidebook (wiki)](https://github.com/samchon/typescript-stl/wiki)
-  - [API Documents](http://samchon.github.io/typescript-stl/api)
-  - [Class Diagram](https://samchon.github.io/typescript-stl/design/class_diagram.pdf)
-
-
-
-## Installation
-Installing *TypeScript-STL* in **node** is very easy. Just install with **npm** and **tsd**.
-
-#### Node
-``` bash
-# Install TypeScript-STL from NPM modules
-npm install --save typescript-stl 
-
-# If you need header, then fetch from the @types
-npm install --save @types/typescript-stl
-```
-
-#### TypeScript
-Don't forget to referencing and importing the ```typescript-stl```.
-
-``` typescript
-/// <reference types="typescript-stl" />
-
-import std = require("typescript-stl");
-let map: std.TreeMap<string, number> = new std.TreeMap<string, number>();
-
-map.insert(std.make_pair("First", 1));
-map.insert(["Second", 2]);
-map.insert_or_assign("Third", 3); // C++17 Feature.
-map.set("Fourth", 4); // Non-standard Feature.
-
-for (let it = map.begin(); !it.equals(map.end()); it = it.next())
-	console.log(it.first, it.second); // key => string, value => number
-```
-
-#### Browser
-*TypeScript-STL* follows *CommonJS* module. You can't use ```require``` statement of *RequireJS*, which is following *AMD* module. Just include *TypeScript-STL*'s *js file* with ```<script>``` tag.
-
-###### In HTML Document
-``` javascript
-<script src="typescript-stl.js"></script>
-```
-
-
-
-## Index of Guidance, Wiki.
-
-  - [**Outline**](https://github.com/samchon/typescript-stl/wiki/Home)
-    - [Introduction](https://github.com/samchon/typescript-stl/wiki/Home#introduction)
-    - [References](https://github.com/samchon/typescript-stl/wiki/Home#references)
-    - [Installation](https://github.com/samchon/typescript-stl/wiki/Home#installation)
-  - [**Differences between C++**](https://github.com/samchon/typescript-stl/wiki/Differences)
-    - [Naming Convention](https://github.com/samchon/typescript-stl/wiki/Differences#naming-convention)
-    - [Operator Overriding](https://github.com/samchon/typescript-stl/wiki/Differences#operator-overriding)
-    - [Iterator](https://github.com/samchon/typescript-stl/wiki/Differences#iterator)
-    - [Tree Container](https://github.com/samchon/typescript-stl/wiki/Differences#tree-container)
-    - [Hash Container](https://github.com/samchon/typescript-stl/wiki/Differences#hash-container)
-  - [**Tutorial**](https://github.com/samchon/typescript-stl/wiki/Tutorial)
-    - [Linear Container](https://github.com/samchon/typescript-stl/wiki/Tutorial#linear-container)
-    - [Tree Container](https://github.com/samchon/typescript-stl/wiki/Tutorial#tree-container)
-    - [Hash Container](https://github.com/samchon/typescript-stl/wiki/Tutorial#hash-container)
-    - [Miscellaneous](https://github.com/samchon/typescript-stl/wiki/Tutorial-Miscellaneous)
-      - [Algorithm](https://github.com/samchon/typescript-stl/wiki/Tutorial-Miscellaneous#algorithm)
-      - [Functional](https://github.com/samchon/typescript-stl/wiki/Tutorial-Miscellaneous#functional)
+  - **Repositories**
+    - [GitHub Repository](https://github.com/samchon/tstl)
+    - [NPM Repository](https://www.npmjs.com/package/tstl)
+  - **Documents**
+    - [**Guide Documents**](https://github.com/samchon/tstl/wiki)
+    - [API Documents](http://samchon.github.io/tstl/api)
+    - [Class Diagram](http://samchon.github.io/tstl/design/class_diagram.pdf)
+  - **Related Projects**
+    - [Samchon-Framework](https://github.com/samchon/framework)
+    - [3D-Bin-Packing](https://github.com/betterwaysystems/packer)

@@ -2,8 +2,8 @@
 
   - [**Outline**](Home)
     - [Introduction](Home#introduction)
-    - [References](Home#references)
     - [Installation](Home#installation)
+    - [References](Home#references)
   - [**Differences between C++**](Differences)
     - [Naming Convention](Differences#naming-convention)
     - [Operator Overriding](Differences#operator-overriding)

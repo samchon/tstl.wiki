@@ -11,6 +11,6 @@
     - [Tree Container](Differences#tree-container)
     - [Hash Container](Differences#hash-container)
   - [**Tutorial**](Tutorial)
-    - [Container](Tutorial#container)
-    - [Algorithm](Tutorial#algorithm)
+    - [Containers](Tutorial_Containers)
+    - [Algorithms](Tutorial_Algorithms)
     - [Thread](Tutorial#thread)

@@ -1,10 +1,10 @@
-## [Home](Home)
+## Home
 - [Introduction](Home#introduction)
 - [Features](Home#features)
 - [Installation](Home#installation)
 - [References](Home#references)
 
-## [Tutorial](Tutorial)
+## Tutorial
 - [Containers](Containers)
   - [Linear Containers](Containers#linear-containers)
   - [Associative Containers](Containers#associative-containers)
@@ -20,7 +20,7 @@
   - [Thread](Functors#thread)
   - [Utility](Functors#utility)
 
-## [Appendix](Appendix)
+## Appendix
 - [FAQ](FAQ)
 - [Roadmap](Roadmap)
 - [Differences](Differences)

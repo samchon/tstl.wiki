@@ -1,4 +1,3 @@
-# Index
 ## [Outline](Home)
 - [Introduction](Home#introduction)
 - [Features](Home#features)

@@ -1,4 +1,4 @@
-##### Index
+## Index
 
   - [**Outline**](Home)
     - [Introduction](Home#introduction)

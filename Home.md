@@ -1,4 +1,6 @@
 # TypeScript-STL
+![Logo](assets/images/logo.png)
+
 **TSTL** is an implementation of STL (Standard Template Library), migrated from C++ to TypeScript. With **TSTL**, you can enjoy the STL's own specific containers, algorithms and functors in the JavaScript. If TypeScript, you also can take advantage of type restrictions and generic programming with the TypeScript. 
 
 **TSTL** provides most features of STL like below:

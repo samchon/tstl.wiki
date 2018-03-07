@@ -22,6 +22,6 @@
 
 ## Appendix
 - [FAQ](FAQ)
-- <a href="https://github.com/samchon/tstl/releases" target="_blank">Release Notes</a>
+- [Release Notes](https://github.com/samchon/tstl/releases)
 - [Roadmap](Roadmap)
 - [Differences](Differences)

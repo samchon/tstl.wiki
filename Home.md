@@ -1,116 +1,36 @@
-# **T**ypeScript **S**tandard **T**emplate **L**ibrary
-[![Build Status](https://travis-ci.org/samchon/tstl.svg?branch=master)](https://travis-ci.org/samchon/tstl)
-[![npm version](https://badge.fury.io/js/tstl.svg)](https://www.npmjs.com/package/tstl)
-[![Downloads](https://img.shields.io/npm/dm/tstl.svg)](https://www.npmjs.com/package/tstl)
-[![DeepScan grade](https://deepscan.io/api/projects/1798/branches/7800/badge/grade.svg)](https://deepscan.io/dashboard#view=project&pid=1798&bid=7800)
-[![Chat on Gitter](https://badges.gitter.im/samchon/tstl.svg)](https://gitter.im/samchon/tstl?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+# TypeScript-STL
+**TSTL** is an implementation of STL (Standard Template Library), migrated from C++ to TypeScript. With **TSTL**, you can enjoy the STL's own specific containers, algorithms and functors in the JavaScript. If TypeScript, you also can take advantage of type restrictions and generic programming with the TypeScript. 
 
-Implementation of STL (Standard Template Library) in TypeScript.
-  - Containers
-  - Iterators
-  - Algorithms
-  - Functors
+**TSTL** provides most features of STL like below:
 
-**TSTL** is an open-source project providing features of STL, migrated from *C++* to *TypeScript*. You can enjoy the STL's own specific *containers*, *algorithms* and *functors* in the JavaScript. If TypeScript, you also can take advantage of type restrictions and generic programming with the TypeScript.
-
-Below components are list of provided objects in the **TSTL**. If you want to know more about the **TSTL**, then please read the [**Guide Documents**](https://github.com/samchon/tstl/wiki).
+  - [Containers](Containers)
+  - [Iterators](Iterators)
+  - [Algorithms](Algorithms)
+  - [Functors](Functors)
 
 
 
-## Features
-### Containers
-  - **Linear Containers**
-    - [Vector `vector`](http://samchon.github.io/tstl/api/classes/std.vector.html)
-    - [Deque `deque`](http://samchon.github.io/tstl/api/classes/std.deque.html)
-    - [List `list`](http://samchon.github.io/tstl/api/classes/std.list.html)
-    - [ForwardList `forward_list`](http://samchon.github.io/tstl/api/classes/std.forwardlist.html)
-    - [VectorBoolean `vector_bool`](http://samchon.github.io/tstl/api/classes/std.vectorboolean.html)
-  - **Associative Containers**
-    - *Tree-structured Containers*
-      - [TreeSet `set`](http://samchon.github.io/tstl/api/classes/std.treeset.html)
-      - [TreeMultiSet `multiset`](http://samchon.github.io/tstl/api/classes/std.treemultiset.html)
-      - [TreeMap `map`](http://samchon.github.io/tstl/api/classes/std.treemap.html)
-      - [TreeMultiMap `multimap`](http://samchon.github.io/tstl/api/classes/std.treemultimap.html)
-    - *Hash-buckets based Container*
-      - [HashSet `unordered_set`](http://samchon.github.io/tstl/api/classes/std.hashset.html)
-      - [HashMultiSet `unordered_multiset`](http://samchon.github.io/tstl/api/classes/std.hashmultiset.html)
-      - [HashMap `unordered_map`](http://samchon.github.io/tstl/api/classes/std.hashmap.html)
-      - [HashMultiMap `unordered_multimap`](http://samchon.github.io/tstl/api/classes/std.hashmultimap.html)
-  - **Adaptor Containers**
-    - [Queue `queue`](http://samchon.github.io/tstl/api/classes/std.queue.html)
-    - [Stack `stack`](http://samchon.github.io/tstl/api/classes/std.stack.html)
-    - [PriorityQueue `priority_queue`](http://samchon.github.io/tstl/api/classes/std.priorityqueue.html)
+## Why I've made the TSTL?
+### In my case
+I'm a programmer researching and optimizing algorithms. Most projects about algorithms have a special step; *demonstration*. In the step, do not consider production and optimization. Only possibility is considered and try to proof the possibility by visulation (demo). 
 
-### Algorithms
-- [`<algorithm>`](http://www.cplusplus.com/reference/algorithm/)
-    - [iterations](https://github.com/samchon/tstl/tree/master/src/std/algorithms/iterations.ts)
-    - [modifiers](https://github.com/samchon/tstl/tree/master/src/std/algorithms/modifiers.ts)
-    - [partition](https://github.com/samchon/tstl/tree/master/src/std/algorithms/partition.ts)
-    - [sorting](https://github.com/samchon/tstl/tree/master/src/std/algorithms/sorting.ts)
-    - [binary search](https://github.com/samchon/tstl/tree/master/src/std/algorithms/binary_search.ts)
-    - [union set](https://github.com/samchon/tstl/tree/master/src/std/algorithms/union_set.ts)
-    - [heap](https://github.com/samchon/tstl/tree/master/src/std/algorithms/heap.ts)
-    - [mathmatics](https://github.com/samchon/tstl/tree/master/src/std/algorithms/mathmatics.ts)
+For a such reason, I prefer to using easy script language and visualization tool, like `TypeScript` & `HTML`, to demonstrate fast. Using the fast tools (`TypeScript` & `HTML`), I've realized some weaknesses of those combination and decided to improve them by myself. It's the reason why I've started the project **TSTL**.
 
-### Functors
-  - [`<exception>`](http://www.cplusplus.com/reference/exception/)
-    - [Exception `exception`](http://samchon.github.io/tstl/api/classes/std.exception.html)
-      - [LogicError `logic_error`](http://samchon.github.io/tstl/api/classes/std.logicerror.html)
-      - [RuntimeError `runtime_error`](http://samchon.github.io/tstl/api/classes/std.runtimeerror.html)
-  - [`<functional>`](http://www.cplusplus.com/reference/functional/)
-    - [IComparable](http://samchon.github.io/tstl/api/interfaces/std.icomparable.html)
-  - [`<special_math>`](http://en.cppreference.com/w/cpp/numeric/special_math)
-  - [`<utility>`](http://www.cplusplus.com/reference/utility/)
-    - [Pair `pair`](http://samchon.github.io/tstl/api/classes/std.pair.html)
-    - [Entry `entry`](http://samchon.github.io/tstl/api/classes/std.entry.html)
-  - [`<thread>`](https://github.com/samchon/tstl/tree/master/src/std/thread.ts)
-    - [ConditionVariable `condition_variable`](http://samchon.github.io/tstl/api/classes/std.conditionvariable.html)
-    - [Mutex `mutex`](http://samchon.github.io/tstl/api/classes/std.mutex.html) & [TimedMutex `timed_mutex`](http://samchon.github.io/tstl/api/classes/std.timedmutex.html)
-    - [SharedMutex `shared_mutex`](http://samchon.github.io/tstl/api/classes/std.sharedmutex.html) & [SharedTimeMutex `shared_timed_mutex`](http://samchon.github.io/tstl/api/classes/std.sharedtimedmutex.html)
-    - (experiments) [Semaphore `semaphore`](http://samchon.github.io/tstl/api/classes/std.experiments.semaphore.html) & [TimedSemaphore `timed_semaphore`](http://samchon.github.io/tstl/api/classes/std.experiments.timedsemaphore.html)
+### Deficits of JS Library
+Basic library provided in JavaScript is very poor. 
 
+Within framework of containers, only `Array` and `Object` (dynamic object, it seems very dangerous) are provided. In nowadays, `Set` and `Map` have newly added. It had seemed like a good new for a while, however, they also make me feeling deficiency. They're too monotonous.
 
-## Installation
-### NPM Module
-Installing **TSTL** in *NodeJS* is very easy. Just install with the `npm`
+  - When tree-based associative containers are required? then how to do?
+  - When key is not an atomic value like `number` or `string`, but an object, then how to do?
+  - Specialization of hash function is required, then how to do?
+  - Sub-iteration is required, then how to do?
 
-```bash
-# Install TSTL from the NPM module
-npm install --save tstl
-```
+Functions are dificit, too. Base library of JS does not provide enough functions. It's possible to fill the dificit functions from lots of external libraries. However, in that case, I can't take any advantage of unified design and pattern. Without unified design and pattern, only spagetti code and vulnerable adaptors are left.
 
-### Usage
-``` typescript
-import std = require("tstl");
+In such terrible environment, we can find a solution by turning away our eyes to STL (Standard Template Library). STL is defined by C++ Standard Committee. Their features have unified design and pattern that is clear and reasonable, because they've improved efficiency and unity for a decade years. If such STL features come into TypeScript, it sounds great, isn't it? That's the reason why I've been making and upgrading the **TSTL**.
 
-let map: std.TreeMap<number, string> = new std.TreeMap<number, string>();
+### For convenient migration
+I repeat that, I'm a programmer researching and optimizing algorithms. I prefer implementing demonstration project by `TypeScript` & `HTML`. After the demonstration, I'll migrate the program to `C++` considering optimization.
 
-// INSERT ITEMS
-map.insert(std.make_pair(1, "First")); // Via tuple
-map.emplace(4, "Fourth"); // C++11 Feature
-map.insert_or_assign(5, "Fifth"); // C++17 Feature
-map.set(9, "Nineth"); // Instead of the operetor[](Key)
-
-// ITERATION
-for (let it = map.begin(); !it.equals(map.end()); it = it.next())
-    console.log(it.first, it.second); // (key => number, value => string)
-
-// LOWER_BOUND
-let x = map.lower_bound(3);
-console.log(`lower bound of 3 is: ${x.first}, ${x.second}`);
-```
-
-
-
-## References
-  - **Repositories**
-    - [GitHub Repository](https://github.com/samchon/tstl)
-    - [NPM Repository](https://www.npmjs.com/package/tstl)
-  - **Documents**
-    - [**Guide Documents**](https://github.com/samchon/tstl/wiki)
-    - [API Documents](http://samchon.github.io/tstl/api)
-    - [Class Diagram](http://samchon.github.io/tstl/design/class_diagram.pdf)
-  - **Related Projects**
-    - [Simple XML](https://github.com/samchon/sxml)
-    - [Samchon-Framework](https://github.com/samchon/framework)
-    - [3D-Bin-Packing](https://github.com/betterwaysystems/packer)
+Migration means re-writing similar code from `TypeScript` to `C++`. Re-writing those codes, haven't I felt inconvenient and anxiety of same designs & interfaces? How comfortable would it be if `TypeScript` and `C++` shares same design and interface in basic level? It's the secondary reason why I've built **TSTL**.

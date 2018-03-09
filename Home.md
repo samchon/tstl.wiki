@@ -24,9 +24,19 @@ Basic library provided in JavaScript is very poor.
 Within framework of containers, only `Array` and `Object` (dynamic object, it seems very dangerous) are provided. In nowadays, `Set` and `Map` have newly added. It had seemed like a good new for a while, however, they also make me feeling deficiency. They're too monotonous.
 
   - When tree-based associative containers are required? then how to do?
+    - [TreeMap `map`](http://samchon.github.io/tstl/api/classes/std.treemap.html)
+    - [TreeMultiMap `multimap`](http://samchon.github.io/tstl/api/classes/std.treemultimap.html)
   - When key is not an atomic value like `number` or `string`, but an object, then how to do?
+    - [IComparable](http://samchon.github.io/tstl/api/interfaces/std.icomparable.html)
+    - [equal_to](http://samchon.github.io/tstl/api/modules/std.html#equal_to)
+    - [less](http://samchon.github.io/tstl/api/modules/std.html#less)
+    - [hash](http://samchon.github.io/tstl/api/modules/std.html#hash)
   - Specialization of hash function is required, then how to do?
+    - [TreeMap.key_comp](http://samchon.github.io/tstl/api/classes/std.treemap.html#key_comp)
+    - [HashMap.key_eq](http://samchon.github.io/tstl/api/classes/std.hashmap.html#key_eq)
+    - [HashMap.hash_function](http://samchon.github.io/tstl/api/classes/std.hashmap.html#hash_function)
   - Sub-iteration is required, then how to do?
+    - [Iterator](Iterators)
 
 Functions are dificit, too. Base library of JS does not provide enough functions. It's possible to fill the dificit functions from lots of external libraries. However, in that case, I can't take any advantage of unified design and pattern. Without unified design and pattern, only spagetti code and vulnerable adaptors are left.
 

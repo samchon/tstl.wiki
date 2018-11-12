@@ -6,8 +6,8 @@
 
 ### Enhancements
   - [x] `<exception>` [exception.name](https://github.com/samchon/tstl/issues/17)
-  - [x] `<functional>` [`get_uid' in `SharedWorker` environment.]()
-  - [x] `<utility>` [`is_node` in `NodeJS` environment.]()
+  - [x] `<functional>` [`get_uid` in *SharedWorker* environment.]()
+  - [x] `<utility>` [`is_node` in bundled *NodeJS* environment.]()
 
 ### Extensions
   - [ ] [**TGrid** - Network extension](https://github.com/samchon/tgrid)

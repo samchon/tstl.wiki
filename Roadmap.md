@@ -10,5 +10,5 @@
   - [x] `<utility>` [`is_node` in *NodeJS* environment with *bundler*.]()
 
 ### Extensions
-  - [ ] [**TGrid** - Network extension](https://github.com/samchon/tgrid)
+  - [ ] `<net>` [**TGrid** - Network extension](https://github.com/samchon/tgrid)
   - [ ] [**ECOL** - Collection extension](https://github.com/samchon/ecol)

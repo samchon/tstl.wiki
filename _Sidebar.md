@@ -13,7 +13,7 @@
 - [Functors](Functors)
   - [Exception](Functors#exception)
   - [Functional](Functors#functional)
-  - [Special Math](Functors#special-math)
+  - [Numeric](Functors#numeric)
   - [Thread](Functors#thread)
   - [Utility](Functors#utility)
 

@@ -11,4 +11,4 @@
 
 ### Extensions
   - [ ] `<experimental/net>` [**TGrid** - Network extension](https://github.com/samchon/tgrid)
-  - [ ] [**ECOL** - Collection extension](https://github.com/samchon/ecol)
+  - [ ] `<non_standard/event>` [**ECOL** - Collection extension](https://github.com/samchon/ecol)

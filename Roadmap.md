@@ -6,9 +6,9 @@
 
 ### Enhancements
   - [x] `<exception>` [exception.name](https://github.com/samchon/tstl/issues/17)
-  - [x] `<functional>` [`get_uid` in *SharedWorker* environment.]()
-  - [x] `<utility>` [`is_node` in *NodeJS* environment with *bundler*.]()
+  - [x] `<functional>` [`get_uid` in *SharedWorker* environment.](https://github.com/samchon/tstl/issues/14)
+  - [x] `<utility>` [`is_node` in *NodeJS* environment with *bundler*.](https://github.com/samchon/tstl/issues/19)
 
 ### Extensions
   - [ ] `<experimental/net>` [**TGrid** - Network extension](https://github.com/samchon/tgrid)
-  - [ ] `<non_standard/event>` [**ECOL** - Collection extension](https://github.com/samchon/ecol)
+  - [ ] [**ECOL** - Collection extension](https://github.com/samchon/ecol)

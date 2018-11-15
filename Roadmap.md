@@ -7,6 +7,7 @@
 
 ### Enhancements
   - [x] `<exception>` [exception.name](https://github.com/samchon/tstl/issues/17)
+  - [x] `<exception>` [set_terminate](https://github.com/samchon/tstl/issues/20)
   - [x] `<functional>` [`get_uid` in *SharedWorker* environment.](https://github.com/samchon/tstl/issues/14)
   - [x] `<utility>` [`is_node` in *NodeJS* environment with *bundler*.](https://github.com/samchon/tstl/issues/19)
 

@@ -3,7 +3,7 @@
   - [ ] `<experimental/thread>` [latch & barrier](https://github.com/samchon/tstl/issues/15)
   - [ ] `<thread>` [unique_lock & shared_lock](https://github.com/samchon/tstl/issues/16)
   - [x] `<algorithm>` [shift_left & shift_right](https://github.com/samchon/tstl/issues/18)
-  - [ ] `<experimental/algorithm>` [erase & erase_if](https://github.com/samchon/tstl/issues/20)
+  - [ ] `<experimental/algorithm>` [erase & erase_if](https://github.com/samchon/tstl/issues/21)
 
 ### Enhancements
   - [x] `<exception>` [exception.name](https://github.com/samchon/tstl/issues/17)

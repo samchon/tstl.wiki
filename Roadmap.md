@@ -1,9 +1,9 @@
 ## v2.1 (December 2018)
 ### New Features
-  - [ ] `<experimental/thread>` [latch & barrier](https://github.com/samchon/tstl/issues/15)
-  - [ ] `<thread>` [unique_lock & shared_lock](https://github.com/samchon/tstl/issues/16)
+  - [x] `<experimental/thread>` [latch & barrier](https://github.com/samchon/tstl/issues/15)
+  - [x] `<thread>` [unique_lock & shared_lock](https://github.com/samchon/tstl/issues/16)
   - [x] `<algorithm>` [shift_left & shift_right](https://github.com/samchon/tstl/issues/18)
-  - [ ] `<experimental/algorithm>` [erase & erase_if](https://github.com/samchon/tstl/issues/21)
+  - [x] `<experimental/algorithm>` [erase & erase_if](https://github.com/samchon/tstl/issues/21)
 
 ### Enhancements
   - [x] `<exception>` [exception.name](https://github.com/samchon/tstl/issues/17)
@@ -12,5 +12,5 @@
   - [x] `<utility>` [`is_node` in *NodeJS* environment with *bundler*.](https://github.com/samchon/tstl/issues/19)
 
 ### Extensions
-  - [ ] `<experimental/net>` [**TGrid** - Network extension](https://github.com/samchon/tgrid)
+  - [x] `<experimental/net>` [**TGrid** - Network extension](https://github.com/samchon/tgrid)
   - [ ] [**ECOL** - Collection extension](https://github.com/samchon/ecol)
